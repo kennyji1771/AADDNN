@@ -1,0 +1,660 @@
+{
+  "pnf": "AADDNN: El nuevo ADN del aprendizaje",
+  "trayectos": [
+    {
+      "id": "principal",
+      "titulo": "AADDNN: El nuevo ADN del aprendizaje",
+      "nivel": "Aprendizaje Abierto",
+      "duracion": "Variable",
+      "semestres": [
+        {
+          "id": "sem1",
+          "titulo": "Semestre Único",
+          "filosofia": "Exploración del conocimiento",
+          "clases": [
+            {
+              "id": "clase_1",
+              "titulo": "AADDNN: Arquitectura de Aprendizaje Desarrollo Dinámico Nuevo Neuronal",
+              "descripcion": "AADDNN: Arquitectura de Aprendizaje Desarrollo Dinámico Nuevo Neuronal\nEl nuevo ADN del aprendizaje consciente\nADDNN: No memorices. Reprograma tu biología.\nEl primer sistema que enseña a tu cerebro mi...",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "clase_1_tema_1",
+                  "titulo": "Tema 1",
+                  "contenido": {
+                    "texto": "AADDNN: Arquitectura de Aprendizaje Desarrollo Dinámico Nuevo Neuronal\nEl nuevo ADN del aprendizaje consciente\nADDNN: No memorices. Reprograma tu biología.\nEl primer sistema que enseña a tu cerebro mientras regenera tus células.\n¿Sobrevives o actualizas? 🔄🧬\nHemos construido una máquina de aprendizaje que transforma cualquier texto (un PDF clásico, un libro sagrado, un manual técnico) en un curso interactivo de 5 niveles jerárquicos (Trayecto → Semestre → Clase → Tema → Consideraciones). No es solo código: es una simbiosis entre tecnología y pedagogía, un modelo replicable que democratiza el conocimiento.\nLa automatización con scripts Python (extraer_fragmentos.py, actualizar_json.py) extrae sabiduría de documentos legacy y la inyecta en estructura.json sin trabajo manual. El despliegue continuo (GitHub + Vercel) mantiene la plataforma viva, y el enfoque low code (gestión desde Excel o formulario web) permite que cualquier docente aporte sin programar.\nAADDNN es el acrónimo de Arquitectura de Aprendizaje Desarrollo Dinámico Nuevo Neuronal. Suena a código fuente de la evolución humana. Con el comando ejecuta el: AADDNN 0 aaddnn, cualquier asistente de IA podrá generar un curso completo desde un único documento. El futuro del aprendizaje es autónomo, regenerativo y neuronal.\nProtocolo de Desarrollo de la Arquitectura de Aprendizaje Desarrollo Dinámico (AADD) – Versión 1.0\nFase 1: Fundación del aula virtual"
+                  },
+                  "consideraciones": [],
+                  "consideraciones_extra": [],
+                  "citas": []
+                }
+              ]
+            },
+            {
+              "id": "clase_2",
+              "titulo": "Capítulo 2",
+              "descripcion": "1.\tCreación del index.html base – Verificación de cédula, registro de usuario, selectores dinámicos (núcleo, PNF, trayecto, semestre)....",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "clase_2_tema_1",
+                  "titulo": "Tema 1",
+                  "contenido": {
+                    "texto": "1.\tCreación del index.html base – Verificación de cédula, registro de usuario, selectores dinámicos (núcleo, PNF, trayecto, semestre)."
+                  },
+                  "consideraciones": [],
+                  "consideraciones_extra": [],
+                  "citas": []
+                }
+              ]
+            },
+            {
+              "id": "clase_3",
+              "titulo": "Capítulo 3",
+              "descripcion": "2.\tConexión con Google Sheets – Script de Apps Script para guardar usuarios, progreso y asistencia....",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "clase_3_tema_1",
+                  "titulo": "Tema 1",
+                  "contenido": {
+                    "texto": "2.\tConexión con Google Sheets – Script de Apps Script para guardar usuarios, progreso y asistencia...."
+                  },
+                  "consideraciones": [],
+                  "consideraciones_extra": [],
+                  "citas": []
+                }
+              ]
+            },
+            {
+              "id": "clase_4",
+              "titulo": "Capítulo 4",
+              "descripcion": "3.\tJerarquía de 5 niveles – Trayecto → Semestre → Clase → Tema → Consideraciones....",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "clase_4_tema_1",
+                  "titulo": "Tema 1",
+                  "contenido": {
+                    "texto": "3.\tJerarquía de 5 niveles – Trayecto → Semestre → Clase → Tema → Consideraciones...."
+                  },
+                  "consideraciones": [],
+                  "consideraciones_extra": [],
+                  "citas": []
+                }
+              ]
+            },
+            {
+              "id": "clase_5",
+              "titulo": "4.\tCurso piloto – “Arquitectura del Computador” (4 clases, 2 semestres).",
+              "descripcion": "4.\tCurso piloto – “Arquitectura del Computador” (4 clases, 2 semestres).\nFase 2: Generalización y automatización...",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "clase_5_tema_1",
+                  "titulo": "Tema 1",
+                  "contenido": {
+                    "texto": "4.\tCurso piloto – “Arquitectura del Computador” (4 clases, 2 semestres).\nFase 2: Generalización y automatización"
+                  },
+                  "consideraciones": [],
+                  "consideraciones_extra": [],
+                  "citas": []
+                }
+              ]
+            },
+            {
+              "id": "clase_6",
+              "titulo": "5.\texcel_a_json.py – Convierte Excel maestro en estructura.json.",
+              "descripcion": "5.\texcel_a_json.py – Convierte Excel maestro en estructura.json....",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "clase_6_tema_1",
+                  "titulo": "Tema 1",
+                  "contenido": {
+                    "texto": "5.\texcel_a_json.py – Convierte Excel maestro en estructura.json...."
+                  },
+                  "consideraciones": [],
+                  "consideraciones_extra": [],
+                  "citas": []
+                }
+              ]
+            },
+            {
+              "id": "clase_7",
+              "titulo": "6.\tGenerador de Excel desde Python – generar_excel_desde_esquema.py.",
+              "descripcion": "6.\tGenerador de Excel desde Python – generar_excel_desde_esquema.py....",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "clase_7_tema_1",
+                  "titulo": "Tema 1",
+                  "contenido": {
+                    "texto": "6.\tGenerador de Excel desde Python – generar_excel_desde_esquema.py...."
+                  },
+                  "consideraciones": [],
+                  "consideraciones_extra": [],
+                  "citas": []
+                }
+              ]
+            },
+            {
+              "id": "clase_8",
+              "titulo": "7.\tDespliegue en Vercel – Integración con GitHub.",
+              "descripcion": "7.\tDespliegue en Vercel – Integración con GitHub....",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "clase_8_tema_1",
+                  "titulo": "Tema 1",
+                  "contenido": {
+                    "texto": "7.\tDespliegue en Vercel – Integración con GitHub...."
+                  },
+                  "consideraciones": [],
+                  "consideraciones_extra": [],
+                  "citas": []
+                }
+              ]
+            },
+            {
+              "id": "clase_9",
+              "titulo": "Fase 3: Enriquecimiento inteligente",
+              "descripcion": "8.\tSegundo curso – “Biohacking Estructural” (40 días, diseño neón, modo oscuro).\nFase 3: Enriquecimiento inteligente...",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "clase_9_tema_1",
+                  "titulo": "Tema 1",
+                  "contenido": {
+                    "texto": "8.\tSegundo curso – “Biohacking Estructural” (40 días, diseño neón, modo oscuro).\nFase 3: Enriquecimiento inteligente"
+                  },
+                  "consideraciones": [],
+                  "consideraciones_extra": [],
+                  "citas": []
+                }
+              ]
+            },
+            {
+              "id": "clase_10",
+              "titulo": "9.\tExtracción desde PDF – Libro “La Curación por El Ayuno” de Alexi Suvorin.",
+              "descripcion": "9.\tExtracción desde PDF – Libro “La Curación por El Ayuno” de Alexi Suvorin....",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "clase_10_tema_1",
+                  "titulo": "Tema 1",
+                  "contenido": {
+                    "texto": "9.\tExtracción desde PDF – Libro “La Curación por El Ayuno” de Alexi Suvorin...."
+                  },
+                  "consideraciones": [],
+                  "consideraciones_extra": [],
+                  "citas": []
+                }
+              ]
+            },
+            {
+              "id": "clase_11",
+              "titulo": "10.\textraer_fragmentos.py – Identifica párrafos relevantes por palabras clave.",
+              "descripcion": "10.\textraer_fragmentos.py – Identifica párrafos relevantes por palabras clave....",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "clase_11_tema_1",
+                  "titulo": "Tema 1",
+                  "contenido": {
+                    "texto": "10.\textraer_fragmentos.py – Identifica párrafos relevantes por palabras clave...."
+                  },
+                  "consideraciones": [],
+                  "consideraciones_extra": [],
+                  "citas": []
+                }
+              ]
+            },
+            {
+              "id": "clase_12",
+              "titulo": "11.\tactualizar_json.py – Añade consideraciones_extra y citas a cada tema.",
+              "descripcion": "11.\tactualizar_json.py – Añade consideraciones_extra y citas a cada tema....",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "clase_12_tema_1",
+                  "titulo": "Tema 1",
+                  "contenido": {
+                    "texto": "11.\tactualizar_json.py – Añade consideraciones_extra y citas a cada tema...."
+                  },
+                  "consideraciones": [],
+                  "consideraciones_extra": [],
+                  "citas": []
+                }
+              ]
+            },
+            {
+              "id": "clase_13",
+              "titulo": "Fase 4: Gestión de versiones y despliegue",
+              "descripcion": "12.\tModificación del index.html – Bloques details / summary para desplegar citas bajo demanda.\nFase 4: Gestión de versiones y despliegue...",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "clase_13_tema_1",
+                  "titulo": "Tema 1",
+                  "contenido": {
+                    "texto": "12.\tModificación del index.html – Bloques details / summary para desplegar citas bajo demanda.\nFase 4: Gestión de versiones y despliegue"
+                  },
+                  "consideraciones": [],
+                  "consideraciones_extra": [],
+                  "citas": []
+                }
+              ]
+            },
+            {
+              "id": "clase_14",
+              "titulo": "13.\tResolución de conflictos Git – Fusión de historiales no relacionados.",
+              "descripcion": "13.\tResolución de conflictos Git – Fusión de historiales no relacionados....",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "clase_14_tema_1",
+                  "titulo": "Tema 1",
+                  "contenido": {
+                    "texto": "13.\tResolución de conflictos Git – Fusión de historiales no relacionados...."
+                  },
+                  "consideraciones": [],
+                  "consideraciones_extra": [],
+                  "citas": []
+                }
+              ]
+            },
+            {
+              "id": "clase_15",
+              "titulo": "14.\tRedeploy manual en Vercel – Actualización en producción.",
+              "descripcion": "14.\tRedeploy manual en Vercel – Actualización en producción....",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "clase_15_tema_1",
+                  "titulo": "Tema 1",
+                  "contenido": {
+                    "texto": "14.\tRedeploy manual en Vercel – Actualización en producción...."
+                  },
+                  "consideraciones": [],
+                  "consideraciones_extra": [],
+                  "citas": []
+                }
+              ]
+            },
+            {
+              "id": "clase_16",
+              "titulo": "Fase 5: Elementos técnicos generados",
+              "descripcion": "15.\tVerificación final – https://biohacking-estructural.vercel.app muestra los desplegables.\nFase 5: Elementos técnicos generados\n•\testructura.json – Modelo de datos jerárquico.\n•\tindex.html – Interfa...",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "clase_16_tema_1",
+                  "titulo": "Tema 1",
+                  "contenido": {
+                    "texto": "15.\tVerificación final – https://biohacking-estructural.vercel.app muestra los desplegables.\nFase 5: Elementos técnicos generados\n•\testructura.json – Modelo de datos jerárquico.\n•\tindex.html – Interfaz universal (registro, navegación, progreso, administración).\n•\tScripts Python: excel_a_json.py, extraer_fragmentos.py, actualizar_json.py.\n•\tGoogle Apps Script – Backend persistente.\n•\tArchivo de texto .txt (fuente de verdad).\n•\tfragmentos_por_dia.csv – Ajustes manuales.\nFase 6: Mejoras apuntadas\n•\tPanel de administración web sin Python.\n•\tSincronización bidireccional con Google Sheets.\n•\tSistema de notificaciones de hitos.\nFase 7: Protocolo AADD (Guía UX)"
+                  },
+                  "consideraciones": [],
+                  "consideraciones_extra": [],
+                  "citas": []
+                }
+              ]
+            },
+            {
+              "id": "clase_17",
+              "titulo": "1. Introducción al protocolo",
+              "descripcion": "1. Introducción al protocolo\nPlataforma de aprendizaje jerárquica (5 niveles) con despliegue estático (HTML/CSS/JS), backend en Google Sheets y despliegue continuo en Vercel....",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "clase_17_tema_1",
+                  "titulo": "Tema 1",
+                  "contenido": {
+                    "texto": "1. Introducción al protocolo\nPlataforma de aprendizaje jerárquica (5 niveles) con despliegue estático (HTML/CSS/JS), backend en Google Sheets y despliegue continuo en Vercel."
+                  },
+                  "consideraciones": [],
+                  "consideraciones_extra": [],
+                  "citas": []
+                }
+              ]
+            },
+            {
+              "id": "clase_18",
+              "titulo": "2. Flujo de usuario (UX)",
+              "descripcion": "2. Flujo de usuario (UX)\n•\tAcceso: cédula → carga perfil/progreso o formulario de registro.\n•\tNavegación: índice desplegable (semestres → clases → temas).\n•\tInteracción: texto, multimedia, quizzes, ma...",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "clase_18_tema_1",
+                  "titulo": "Tema 1",
+                  "contenido": {
+                    "texto": "2. Flujo de usuario (UX)\n•\tAcceso: cédula → carga perfil/progreso o formulario de registro.\n•\tNavegación: índice desplegable (semestres → clases → temas).\n•\tInteracción: texto, multimedia, quizzes, marcar completado.\n•\tProgreso: checks visuales, porcentaje de avance.\n•\tAdministración: editar estructura, fechas, ver asistencias."
+                  },
+                  "consideraciones": [],
+                  "consideraciones_extra": [],
+                  "citas": []
+                }
+              ]
+            },
+            {
+              "id": "clase_19",
+              "titulo": "3. Componentes técnicos",
+              "descripcion": "3. Componentes técnicos\n•\tFrontend: HTML/CSS/JS, drawer, modales, modo oscuro, responsive.\n•\tBackend: Google Apps Script (doGet, doPost, hojas: Usuarios, Progreso, Asistencia, ConfigClases, Estructura...",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "clase_19_tema_1",
+                  "titulo": "Tema 1",
+                  "contenido": {
+                    "texto": "3. Componentes técnicos\n•\tFrontend: HTML/CSS/JS, drawer, modales, modo oscuro, responsive.\n•\tBackend: Google Apps Script (doGet, doPost, hojas: Usuarios, Progreso, Asistencia, ConfigClases, EstructuraJSON).\n•\tDatos: estructura.json con jerarquía pnf → trayectos[] → semestres[] → clases[] → temas[].\n•\tHerramientas auxiliares: Python scripts para conversión Excel↔JSON y extracción desde textos."
+                  },
+                  "consideraciones": [],
+                  "consideraciones_extra": [],
+                  "citas": []
+                }
+              ]
+            },
+            {
+              "id": "clase_20",
+              "titulo": "4. Pasos de implementación (para IA/asistente)",
+              "descripcion": "4. Pasos de implementación (para IA/asistente)...",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "clase_20_tema_1",
+                  "titulo": "Tema 1",
+                  "contenido": {
+                    "texto": "4. Pasos de implementación (para IA/asistente)..."
+                  },
+                  "consideraciones": [],
+                  "consideraciones_extra": [],
+                  "citas": []
+                }
+              ]
+            },
+            {
+              "id": "clase_21",
+              "titulo": "1.\tGenerar index.html base.",
+              "descripcion": "1.\tGenerar index.html base....",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "clase_21_tema_1",
+                  "titulo": "Tema 1",
+                  "contenido": {
+                    "texto": "1.\tGenerar index.html base...."
+                  },
+                  "consideraciones": [],
+                  "consideraciones_extra": [],
+                  "citas": []
+                }
+              ]
+            },
+            {
+              "id": "clase_22",
+              "titulo": "2.\tConfigurar Google Apps Script y obtener URL.",
+              "descripcion": "2.\tConfigurar Google Apps Script y obtener URL....",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "clase_22_tema_1",
+                  "titulo": "Tema 1",
+                  "contenido": {
+                    "texto": "2.\tConfigurar Google Apps Script y obtener URL...."
+                  },
+                  "consideraciones": [],
+                  "consideraciones_extra": [],
+                  "citas": []
+                }
+              ]
+            },
+            {
+              "id": "clase_23",
+              "titulo": "3.\tCrear estructura.json de ejemplo.",
+              "descripcion": "3.\tCrear estructura.json de ejemplo....",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "clase_23_tema_1",
+                  "titulo": "Tema 1",
+                  "contenido": {
+                    "texto": "3.\tCrear estructura.json de ejemplo...."
+                  },
+                  "consideraciones": [],
+                  "consideraciones_extra": [],
+                  "citas": []
+                }
+              ]
+            },
+            {
+              "id": "clase_24",
+              "titulo": "4.\tDesplegar en GitHub y Vercel.",
+              "descripcion": "4.\tDesplegar en GitHub y Vercel....",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "clase_24_tema_1",
+                  "titulo": "Tema 1",
+                  "contenido": {
+                    "texto": "4.\tDesplegar en GitHub y Vercel...."
+                  },
+                  "consideraciones": [],
+                  "consideraciones_extra": [],
+                  "citas": []
+                }
+              ]
+            },
+            {
+              "id": "clase_25",
+              "titulo": "5.\t(Opcional) Ejecutar scripts Python para enriquecer contenido.",
+              "descripcion": "5.\t(Opcional) Ejecutar scripts Python para enriquecer contenido....",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "clase_25_tema_1",
+                  "titulo": "Tema 1",
+                  "contenido": {
+                    "texto": "5.\t(Opcional) Ejecutar scripts Python para enriquecer contenido...."
+                  },
+                  "consideraciones": [],
+                  "consideraciones_extra": [],
+                  "citas": []
+                }
+              ]
+            },
+            {
+              "id": "clase_26",
+              "titulo": "5. Personalización y branding",
+              "descripcion": "5. Personalización y branding\n•\tTítulo, logo, favicon, colores CSS, textos....",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "clase_26_tema_1",
+                  "titulo": "Tema 1",
+                  "contenido": {
+                    "texto": "5. Personalización y branding\n•\tTítulo, logo, favicon, colores CSS, textos...."
+                  },
+                  "consideraciones": [],
+                  "consideraciones_extra": [],
+                  "citas": []
+                }
+              ]
+            },
+            {
+              "id": "clase_27",
+              "titulo": "6. Seguridad y mantenimiento",
+              "descripcion": "6. Seguridad y mantenimiento\n•\tContraseña admin en texto plano (mejorable).\n•\tHoja de cálculo no pública.\n•\tmode: 'no-cors' en fetch....",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "clase_27_tema_1",
+                  "titulo": "Tema 1",
+                  "contenido": {
+                    "texto": "6. Seguridad y mantenimiento\n•\tContraseña admin en texto plano (mejorable).\n•\tHoja de cálculo no pública.\n•\tmode: 'no-cors' en fetch."
+                  },
+                  "consideraciones": [],
+                  "consideraciones_extra": [],
+                  "citas": []
+                }
+              ]
+            },
+            {
+              "id": "clase_28",
+              "titulo": "7. Referencias",
+              "descripcion": "7. Referencias\n•\tFont Awesome, Google Fonts, Vercel, GitHub....",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "clase_28_tema_1",
+                  "titulo": "Tema 1",
+                  "contenido": {
+                    "texto": "7. Referencias\n•\tFont Awesome, Google Fonts, Vercel, GitHub...."
+                  },
+                  "consideraciones": [],
+                  "consideraciones_extra": [],
+                  "citas": []
+                }
+              ]
+            },
+            {
+              "id": "clase_29",
+              "titulo": "8. Conclusión",
+              "descripcion": "8. Conclusión\nSiguiendo este protocolo, cualquier desarrollador o IA puede construir un sistema educativo completo, extensible y de bajo costo.\n Automatización final: el comando aaddnn\nPara que cualqu...",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "clase_29_tema_1",
+                  "titulo": "Tema 1",
+                  "contenido": {
+                    "texto": "8. Conclusión\nSiguiendo este protocolo, cualquier desarrollador o IA puede construir un sistema educativo completo, extensible y de bajo costo.\n Automatización final: el comando aaddnn\nPara que cualquier persona pueda crear un curso con solo adjuntar un documento y ejecutar:\npowershell\nejecuta el: AADDNN 0 aaddnn\nDebemos crear un script aaddnn.ps1 (o aaddnn.py) que:"
+                  },
+                  "consideraciones": [],
+                  "consideraciones_extra": [],
+                  "citas": []
+                }
+              ]
+            },
+            {
+              "id": "clase_30",
+              "titulo": "1.\tReciba un archivo (PDF, DOCX, TXT) y un nombre de curso.",
+              "descripcion": "1.\tReciba un archivo (PDF, DOCX, TXT) y un nombre de curso....",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "clase_30_tema_1",
+                  "titulo": "Tema 1",
+                  "contenido": {
+                    "texto": "1.\tReciba un archivo (PDF, DOCX, TXT) y un nombre de curso...."
+                  },
+                  "consideraciones": [],
+                  "consideraciones_extra": [],
+                  "citas": []
+                }
+              ]
+            },
+            {
+              "id": "clase_31",
+              "titulo": "2.\tConvierta el archivo a TXT (si es PDF/DOCX).",
+              "descripcion": "2.\tConvierta el archivo a TXT (si es PDF/DOCX)....",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "clase_31_tema_1",
+                  "titulo": "Tema 1",
+                  "contenido": {
+                    "texto": "2.\tConvierta el archivo a TXT (si es PDF/DOCX)...."
+                  },
+                  "consideraciones": [],
+                  "consideraciones_extra": [],
+                  "citas": []
+                }
+              ]
+            },
+            {
+              "id": "clase_32",
+              "titulo": "Capítulo 32",
+              "descripcion": "3.\tExtraiga capítulos/secciones usando detección de patrones (por ejemplo, líneas con números romanos, “Capítulo”, “Tema”, etc.) o una IA ligera....",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "clase_32_tema_1",
+                  "titulo": "Tema 1",
+                  "contenido": {
+                    "texto": "3.\tExtraiga capítulos/secciones usando detección de patrones (por ejemplo, líneas con números romanos, “Capítulo”, “Tema”, etc.) o una IA ligera."
+                  },
+                  "consideraciones": [],
+                  "consideraciones_extra": [],
+                  "citas": []
+                }
+              ]
+            },
+            {
+              "id": "clase_33",
+              "titulo": "Capítulo 33",
+              "descripcion": "4.\tGenere automáticamente estructura.json asignando cada capítulo a un nivel (Trayecto fijo, Semestre por defecto, Clase = capítulo, Tema = sección)....",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "clase_33_tema_1",
+                  "titulo": "Tema 1",
+                  "contenido": {
+                    "texto": "4.\tGenere automáticamente estructura.json asignando cada capítulo a un nivel (Trayecto fijo, Semestre por defecto, Clase = capítulo, Tema = sección)."
+                  },
+                  "consideraciones": [],
+                  "consideraciones_extra": [],
+                  "citas": []
+                }
+              ]
+            },
+            {
+              "id": "clase_34",
+              "titulo": "5.\tCree un index.html con el título y branding del curso.",
+              "descripcion": "5.\tCree un index.html con el título y branding del curso....",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "clase_34_tema_1",
+                  "titulo": "Tema 1",
+                  "contenido": {
+                    "texto": "5.\tCree un index.html con el título y branding del curso...."
+                  },
+                  "consideraciones": [],
+                  "consideraciones_extra": [],
+                  "citas": []
+                }
+              ]
+            },
+            {
+              "id": "clase_35",
+              "titulo": "Estructura del script (pseudocódigo):",
+              "descripcion": "6.\tInicialice Git, suba a GitHub (usando el token del usuario) y despliegue en Vercel (si tiene la CLI instalada).\nEstructura del script (pseudocódigo):\npython\n# aaddnn.py\nimport sys, os, json, subpro...",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "clase_35_tema_1",
+                  "titulo": "Tema 1",
+                  "contenido": {
+                    "texto": "6.\tInicialice Git, suba a GitHub (usando el token del usuario) y despliegue en Vercel (si tiene la CLI instalada).\nEstructura del script (pseudocódigo):\npython\n# aaddnn.py\nimport sys, os, json, subprocess\nfrom docx import Document\nimport PyPDF2"
+                  },
+                  "consideraciones": [],
+                  "consideraciones_extra": [],
+                  "citas": []
+                },
+                {
+                  "id": "clase_35_tema_2",
+                  "titulo": "Tema 2",
+                  "contenido": {
+                    "texto": "if __name__ == \"__main__\":\n    # leer argumentos: documento, nombre_curso\n    # ejecutar pipeline\nPara que el asistente (IA) esté entrenado, bastará con que conozca este protocolo y pueda ejecutar el script. Nosotros le proporcionaremos el código completo.\n Conclusión final\nHemos construido una máquina de aprendizaje que convierte cualquier texto en un curso interactivo, autogestionable y enriquecido. El protocolo AADDNN es replicable para cualquier disciplina, y el comando ejecuta el: AADDNN 0 aaddnn lo reducirá a un solo paso. Este es el nuevo ADN del aprendizaje consciente."
+                  },
+                  "consideraciones": [],
+                  "consideraciones_extra": [],
+                  "citas": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

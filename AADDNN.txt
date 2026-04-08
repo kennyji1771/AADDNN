@@ -1,0 +1,114 @@
+AADDNN: Arquitectura de Aprendizaje Desarrollo Dinámico Nuevo Neuronal
+El nuevo ADN del aprendizaje consciente
+ADDNN: No memorices. Reprograma tu biología.
+El primer sistema que enseña a tu cerebro mientras regenera tus células.
+¿Sobrevives o actualizas? 🔄🧬
+Hemos construido una máquina de aprendizaje que transforma cualquier texto (un PDF clásico, un libro sagrado, un manual técnico) en un curso interactivo de 5 niveles jerárquicos (Trayecto → Semestre → Clase → Tema → Consideraciones). No es solo código: es una simbiosis entre tecnología y pedagogía, un modelo replicable que democratiza el conocimiento.
+La automatización con scripts Python (extraer_fragmentos.py, actualizar_json.py) extrae sabiduría de documentos legacy y la inyecta en estructura.json sin trabajo manual. El despliegue continuo (GitHub + Vercel) mantiene la plataforma viva, y el enfoque low code (gestión desde Excel o formulario web) permite que cualquier docente aporte sin programar.
+AADDNN es el acrónimo de Arquitectura de Aprendizaje Desarrollo Dinámico Nuevo Neuronal. Suena a código fuente de la evolución humana. Con el comando ejecuta el: AADDNN 0 aaddnn, cualquier asistente de IA podrá generar un curso completo desde un único documento. El futuro del aprendizaje es autónomo, regenerativo y neuronal.
+Protocolo de Desarrollo de la Arquitectura de Aprendizaje Desarrollo Dinámico (AADD) – Versión 1.0
+Fase 1: Fundación del aula virtual
+1.	Creación del index.html base – Verificación de cédula, registro de usuario, selectores dinámicos (núcleo, PNF, trayecto, semestre).
+2.	Conexión con Google Sheets – Script de Apps Script para guardar usuarios, progreso y asistencia.
+3.	Jerarquía de 5 niveles – Trayecto → Semestre → Clase → Tema → Consideraciones.
+4.	Curso piloto – “Arquitectura del Computador” (4 clases, 2 semestres).
+Fase 2: Generalización y automatización
+5.	excel_a_json.py – Convierte Excel maestro en estructura.json.
+6.	Generador de Excel desde Python – generar_excel_desde_esquema.py.
+7.	Despliegue en Vercel – Integración con GitHub.
+8.	Segundo curso – “Biohacking Estructural” (40 días, diseño neón, modo oscuro).
+Fase 3: Enriquecimiento inteligente
+9.	Extracción desde PDF – Libro “La Curación por El Ayuno” de Alexi Suvorin.
+10.	extraer_fragmentos.py – Identifica párrafos relevantes por palabras clave.
+11.	actualizar_json.py – Añade consideraciones_extra y citas a cada tema.
+12.	Modificación del index.html – Bloques details / summary para desplegar citas bajo demanda.
+Fase 4: Gestión de versiones y despliegue
+13.	Resolución de conflictos Git – Fusión de historiales no relacionados.
+14.	Redeploy manual en Vercel – Actualización en producción.
+15.	Verificación final – https://biohacking-estructural.vercel.app muestra los desplegables.
+Fase 5: Elementos técnicos generados
+•	estructura.json – Modelo de datos jerárquico.
+•	index.html – Interfaz universal (registro, navegación, progreso, administración).
+•	Scripts Python: excel_a_json.py, extraer_fragmentos.py, actualizar_json.py.
+•	Google Apps Script – Backend persistente.
+•	Archivo de texto .txt (fuente de verdad).
+•	fragmentos_por_dia.csv – Ajustes manuales.
+Fase 6: Mejoras apuntadas
+•	Panel de administración web sin Python.
+•	Sincronización bidireccional con Google Sheets.
+•	Sistema de notificaciones de hitos.
+Fase 7: Protocolo AADD (Guía UX)
+1. Introducción al protocolo
+Plataforma de aprendizaje jerárquica (5 niveles) con despliegue estático (HTML/CSS/JS), backend en Google Sheets y despliegue continuo en Vercel.
+2. Flujo de usuario (UX)
+•	Acceso: cédula → carga perfil/progreso o formulario de registro.
+•	Navegación: índice desplegable (semestres → clases → temas).
+•	Interacción: texto, multimedia, quizzes, marcar completado.
+•	Progreso: checks visuales, porcentaje de avance.
+•	Administración: editar estructura, fechas, ver asistencias.
+3. Componentes técnicos
+•	Frontend: HTML/CSS/JS, drawer, modales, modo oscuro, responsive.
+•	Backend: Google Apps Script (doGet, doPost, hojas: Usuarios, Progreso, Asistencia, ConfigClases, EstructuraJSON).
+•	Datos: estructura.json con jerarquía pnf → trayectos[] → semestres[] → clases[] → temas[].
+•	Herramientas auxiliares: Python scripts para conversión Excel↔JSON y extracción desde textos.
+4. Pasos de implementación (para IA/asistente)
+1.	Generar index.html base.
+2.	Configurar Google Apps Script y obtener URL.
+3.	Crear estructura.json de ejemplo.
+4.	Desplegar en GitHub y Vercel.
+5.	(Opcional) Ejecutar scripts Python para enriquecer contenido.
+5. Personalización y branding
+•	Título, logo, favicon, colores CSS, textos.
+6. Seguridad y mantenimiento
+•	Contraseña admin en texto plano (mejorable).
+•	Hoja de cálculo no pública.
+•	mode: 'no-cors' en fetch.
+7. Referencias
+•	Font Awesome, Google Fonts, Vercel, GitHub.
+8. Conclusión
+Siguiendo este protocolo, cualquier desarrollador o IA puede construir un sistema educativo completo, extensible y de bajo costo.
+ Automatización final: el comando aaddnn
+Para que cualquier persona pueda crear un curso con solo adjuntar un documento y ejecutar:
+powershell
+ejecuta el: AADDNN 0 aaddnn
+Debemos crear un script aaddnn.ps1 (o aaddnn.py) que:
+1.	Reciba un archivo (PDF, DOCX, TXT) y un nombre de curso.
+2.	Convierta el archivo a TXT (si es PDF/DOCX).
+3.	Extraiga capítulos/secciones usando detección de patrones (por ejemplo, líneas con números romanos, “Capítulo”, “Tema”, etc.) o una IA ligera.
+4.	Genere automáticamente estructura.json asignando cada capítulo a un nivel (Trayecto fijo, Semestre por defecto, Clase = capítulo, Tema = sección).
+5.	Cree un index.html con el título y branding del curso.
+6.	Inicialice Git, suba a GitHub (usando el token del usuario) y despliegue en Vercel (si tiene la CLI instalada).
+Estructura del script (pseudocódigo):
+python
+# aaddnn.py
+import sys, os, json, subprocess
+from docx import Document
+import PyPDF2
+
+def convertir_a_txt(ruta):
+    # convertir PDF/DOCX a TXT
+    pass
+
+def extraer_estructura(txt):
+    # devuelve dict con jerarquía de 5 niveles
+    pass
+
+def generar_json(estructura, nombre_curso):
+    # crear estructura.json
+    pass
+
+def generar_html(titulo, colores):
+    # personalizar index.html a partir de plantilla
+    pass
+
+def git_push_y_vercel():
+    # ejecutar comandos git y vercel
+    pass
+
+if __name__ == "__main__":
+    # leer argumentos: documento, nombre_curso
+    # ejecutar pipeline
+Para que el asistente (IA) esté entrenado, bastará con que conozca este protocolo y pueda ejecutar el script. Nosotros le proporcionaremos el código completo.
+ Conclusión final
+Hemos construido una máquina de aprendizaje que convierte cualquier texto en un curso interactivo, autogestionable y enriquecido. El protocolo AADDNN es replicable para cualquier disciplina, y el comando ejecuta el: AADDNN 0 aaddnn lo reducirá a un solo paso. Este es el nuevo ADN del aprendizaje consciente.
+

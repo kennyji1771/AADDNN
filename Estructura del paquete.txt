@@ -1,0 +1,11 @@
+AADDNN_Package/
+├── aaddnn.py                # Script principal
+├── requirements.txt         # Dependencias Python
+├── README.md                # Instrucciones
+├── templates/
+│   ├── index_template.html  # Plantilla del frontend (con marcadores)
+│   └── estructura_template.json # Plantilla base (opcional)
+├── scripts/
+│   ├── extraer_fragmentos.py  (opcional, ya integrado en aaddnn.py)
+│   └── actualizar_json.py     (opcional)
+└── assets/                     (iconos, imágenes por defecto)

@@ -1,0 +1,267 @@
+{
+  "pnf": "AADDNN",
+  "titulo": "Arquitectura de Aprendizaje Desarrollo Dinámico Nuevo Neuronal",
+  "subtitulo": "El nuevo ADN del aprendizaje consciente",
+  "trayectos": [
+    {
+      "nombre": "Trayecto Inicial",
+      "semestres": [
+        {
+          "nombre": "Fase 1: Fundación del aula virtual",
+          "clases": [
+            {
+              "nombre": "1.1 Creación del index.html base",
+              "temas": [
+                {
+                  "nombre": "Verificación de cédula",
+                  "consideraciones": "Implementar registro de usuario, selectores dinámicos (núcleo, PNF, trayecto, semestre)."
+                },
+                {
+                  "nombre": "Conexión con Google Sheets",
+                  "consideraciones": "Script de Apps Script para guardar usuarios, progreso y asistencia."
+                }
+              ]
+            },
+            {
+              "nombre": "1.2 Jerarquía de 5 niveles",
+              "temas": [
+                {
+                  "nombre": "Trayecto → Semestre → Clase → Tema → Consideraciones",
+                  "consideraciones": "Modelo base de la plataforma."
+                }
+              ]
+            },
+            {
+              "nombre": "1.3 Curso piloto: Arquitectura del Computador",
+              "temas": [
+                {
+                  "nombre": "4 clases, 2 semestres",
+                  "consideraciones": "Validación del modelo."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Fase 2: Generalización y automatización",
+          "clases": [
+            {
+              "nombre": "2.1 excel_a_json.py",
+              "temas": [
+                {
+                  "nombre": "Conversión Excel maestro a estructura.json",
+                  "consideraciones": "Automatización del modelo de datos."
+                }
+              ]
+            },
+            {
+              "nombre": "2.2 Generador de Excel desde Python",
+              "temas": [
+                {
+                  "nombre": "generar_excel_desde_esquema.py",
+                  "consideraciones": "Herramienta bidireccional."
+                }
+              ]
+            },
+            {
+              "nombre": "2.3 Despliegue en Vercel",
+              "temas": [
+                {
+                  "nombre": "Integración con GitHub",
+                  "consideraciones": "CI/CD para la plataforma."
+                }
+              ]
+            },
+            {
+              "nombre": "2.4 Segundo curso: Biohacking Estructural",
+              "temas": [
+                {
+                  "nombre": "40 días, diseño neón, modo oscuro",
+                  "consideraciones": "Validación del modelo con estética avanzada."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Fase 3: Enriquecimiento inteligente",
+          "clases": [
+            {
+              "nombre": "3.1 Extracción desde PDF",
+              "temas": [
+                {
+                  "nombre": "Libro 'La Curación por El Ayuno' de Alexi Suvorin",
+                  "consideraciones": "Fuente de conocimiento."
+                }
+              ]
+            },
+            {
+              "nombre": "3.2 extraer_fragmentos.py",
+              "temas": [
+                {
+                  "nombre": "Identificación de párrafos relevantes por palabras clave",
+                  "consideraciones": "Minería de texto."
+                }
+              ]
+            },
+            {
+              "nombre": "3.3 actualizar_json.py",
+              "temas": [
+                {
+                  "nombre": "Añadir consideraciones_extra y citas",
+                  "consideraciones": "Enriquecimiento automático."
+                }
+              ]
+            },
+            {
+              "nombre": "3.4 Modificación del index.html",
+              "temas": [
+                {
+                  "nombre": "Bloques details/summary para citas",
+                  "consideraciones": "Visualización bajo demanda."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Fase 4: Gestión de versiones y despliegue",
+          "clases": [
+            {
+              "nombre": "4.1 Resolución de conflictos Git",
+              "temas": [
+                {
+                  "nombre": "Fusión de historiales no relacionados",
+                  "consideraciones": "Mantenimiento del repositorio."
+                }
+              ]
+            },
+            {
+              "nombre": "4.2 Redeploy manual en Vercel",
+              "temas": [
+                {
+                  "nombre": "Actualización en producción",
+                  "consideraciones": "Control de versiones."
+                }
+              ]
+            },
+            {
+              "nombre": "4.3 Verificación final",
+              "temas": [
+                {
+                  "nombre": "https://biohacking-estructural.vercel.app",
+                  "consideraciones": "Desplegables funcionando."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Fase 5: Elementos técnicos generados",
+          "clases": [
+            {
+              "nombre": "5.1 estructura.json",
+              "temas": [
+                {
+                  "nombre": "Modelo de datos jerárquico",
+                  "consideraciones": "Fuente de verdad."
+                }
+              ]
+            },
+            {
+              "nombre": "5.2 index.html",
+              "temas": [
+                {
+                  "nombre": "Interfaz universal",
+                  "consideraciones": "Registro, navegación, progreso, administración."
+                }
+              ]
+            },
+            {
+              "nombre": "5.3 Scripts Python",
+              "temas": [
+                {
+                  "nombre": "excel_a_json.py, extraer_fragmentos.py, actualizar_json.py",
+                  "consideraciones": "Automatización del pipeline."
+                }
+              ]
+            },
+            {
+              "nombre": "5.4 Google Apps Script",
+              "temas": [
+                {
+                  "nombre": "Backend persistente",
+                  "consideraciones": "Hojas: Usuarios, Progreso, Asistencia, ConfigClases, EstructuraJSON."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Fase 6: Mejoras apuntadas",
+          "clases": [
+            {
+              "nombre": "6.1 Panel de administración web sin Python",
+              "temas": [
+                {
+                  "nombre": "Gestión desde navegador",
+                  "consideraciones": "Low-code para docentes."
+                }
+              ]
+            },
+            {
+              "nombre": "6.2 Sincronización bidireccional con Google Sheets",
+              "temas": [
+                {
+                  "nombre": "Editar desde Excel o web",
+                  "consideraciones": "Flexibilidad de datos."
+                }
+              ]
+            },
+            {
+              "nombre": "6.3 Sistema de notificaciones de hitos",
+              "temas": [
+                {
+                  "nombre": "Alertas de progreso",
+                  "consideraciones": "Gamificación."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Fase 7: Protocolo AADD (Guía UX) y Automatización final",
+          "clases": [
+            {
+              "nombre": "7.1 Flujo de usuario",
+              "temas": [
+                {
+                  "nombre": "Acceso con cédula, navegación, progreso",
+                  "consideraciones": "UX completa."
+                }
+              ]
+            },
+            {
+              "nombre": "7.2 Componentes técnicos",
+              "temas": [
+                {
+                  "nombre": "Frontend, Backend Apps Script, estructura.json",
+                  "consideraciones": "Arquitectura desacoplada."
+                }
+              ]
+            },
+            {
+              "nombre": "7.3 El comando aaddnn",
+              "temas": [
+                {
+                  "nombre": "ejecuta el: AADDNN 0 aaddnn",
+                  "consideraciones": "Script que convierte cualquier documento en curso completo (PDF/DOCX/TXT → JSON → HTML → Git → Vercel)."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
